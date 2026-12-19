@@ -97,6 +97,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Openlayer Agentic Access](https://apis.io/agentic-access/openlayer/openlayer-agentic-access/)
 
+#### JSON Schema (19)
+
+The data models the API reads and writes.
+
+- [Commit](https://apis.io/schemas/openlayer/openlayer-commit/)
+- [CommitList](https://apis.io/schemas/openlayer/openlayer-commit-list/)
+- [CreateCommitRequest](https://apis.io/schemas/openlayer/openlayer-create-commit-request/)
+- [CreateProjectRequest](https://apis.io/schemas/openlayer/openlayer-create-project-request/)
+- [CreateTestRequest](https://apis.io/schemas/openlayer/openlayer-create-test-request/)
+- [DataStreamRequest](https://apis.io/schemas/openlayer/openlayer-data-stream-request/)
+- [DataStreamResponse](https://apis.io/schemas/openlayer/openlayer-data-stream-response/)
+- [InferencePipeline](https://apis.io/schemas/openlayer/openlayer-inference-pipeline/)
+- [PresignedUrl](https://apis.io/schemas/openlayer/openlayer-presigned-url/)
+- [Project](https://apis.io/schemas/openlayer/openlayer-project/)
+- [ProjectList](https://apis.io/schemas/openlayer/openlayer-project-list/)
+- [Row](https://apis.io/schemas/openlayer/openlayer-row/)
+- [Test](https://apis.io/schemas/openlayer/openlayer-test/)
+- [TestList](https://apis.io/schemas/openlayer/openlayer-test-list/)
+- [TestResult](https://apis.io/schemas/openlayer/openlayer-test-result/)
+- [TestResultList](https://apis.io/schemas/openlayer/openlayer-test-result-list/)
+- [UpdateInferencePipelineRequest](https://apis.io/schemas/openlayer/openlayer-update-inference-pipeline-request/)
+- [UpdateRowRequest](https://apis.io/schemas/openlayer/openlayer-update-row-request/)
+- [UpdateTestsRequest](https://apis.io/schemas/openlayer/openlayer-update-tests-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Openlayer Context](https://apis.io/jsonld/openlayer/openlayer-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -109,13 +139,20 @@ Postman and Open Collection request collections.
 - [Openlayer Commits Storage API](https://apis.io/collections/openlayer/open-openlayer-storage-api/)
 - [Openlayer Commits Tests API](https://apis.io/collections/openlayer/open-openlayer-tests-api/)
 
-#### Security (3)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Openlayer API Rules](https://apis.io/rules/openlayer/openlayer-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Openlayer Authentication](https://apis.io/security/openlayer/openlayer-authentication/)
 - [Openlayer Domain Security](https://apis.io/security/openlayer/openlayer-domain-security/)
 - [Openlayer Trust Center](https://apis.io/security/openlayer/openlayer-trust-center/)
+- [Openlayer Vulnerability Disclosure](https://apis.io/security/openlayer/openlayer-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -141,23 +178,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.openlayer.com)
 - [Documentation](https://www.openlayer.com/docs)
+- [Getting started](https://www.openlayer.com/blog/claude-desktop-llm-gateway-setup)
+- [API reference](https://docs.openlayer.com/introduction)
+- [Pricing](https://www.openlayer.com/pricing)
+- [Sign up](https://app.openlayer.com/signup)
+- [Changelog](https://www.openlayer.com/changelog)
 - [Blog](https://www.openlayer.com/blog)
+- [Security](https://www.openlayer.com/security)
+- [Compliance](https://www.openlayer.com/security)
+- [Terms of service](https://www.openlayer.com/terms-of-service)
+- [Privacy policy](https://www.openlayer.com/privacy-policy)
 - [GitHub](https://github.com/openlayer-ai)
 
 ## API Evangelist rating
 
-**Kin Score 29.2** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 32.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 50.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 75.0 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 13.2 |
+| Access clarity | 14.9 |
 
-**Agent readiness 42.4** — agent-ready (gated down from agent-native)
+**Agent readiness 47.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,7 +213,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -182,8 +228,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openlayer/](https://apis.io/providers/openlayer/).
 
